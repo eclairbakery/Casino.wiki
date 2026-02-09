@@ -1,12 +1,13 @@
 This page feature things on the priority list.
 
-**High priority:**
-none
+# High priority:
+- more funny texts in `work`, `slut`, `crime`
+- blackjack should not be as easy to win as it is now
 
-**Medium priority:**
+## Medium priority:
 - daily income
 - less fair coinflip and ability to bet more than 50 dollars
-- blackjack should not be as easy to win as it is now
+- `all` support everywhere
 
 **Low priority:**
 - inventory, not only immediate use
