@@ -9,7 +9,7 @@ This page feature things on the priority list.
 - less fair coinflip and ability to bet more than 50 dollars
 - `all` support everywhere
 
-# Low priority:
+## Low priority:
 - inventory, not only immediate use
 
 ## Done
