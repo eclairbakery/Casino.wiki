@@ -6,7 +6,6 @@ This page feature things on the priority list.
 
 ## Medium priority
 - daily income
-- less fair coinflip and ability to bet more than 50 dollars
 - `all` support everywhere
 
 ## Low priority
@@ -14,6 +13,7 @@ This page feature things on the priority list.
 
 ## Done
 
+- less fair coinflip and ability to bet more than 50 dollars
 - finish the shop 
 - more cards in blackjack (`2 3 4 5 6 7 8 9 T J Q K A `)
 - multiple blackjack games should not be opened at once
