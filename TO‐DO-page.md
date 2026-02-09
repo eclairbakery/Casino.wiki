@@ -1,7 +1,7 @@
 This page feature things on the priority list.
 
 **High priority:**
-- multiple blackjack games can be opened at once
+- multiple blackjack games should not be opened at once
 - finish the shop (*in progress*)
 
 **Medium priority:**
