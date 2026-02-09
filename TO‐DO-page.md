@@ -2,7 +2,6 @@ This page feature things on the priority list.
 
 **High priority:**
 - multiple blackjack games should not be opened at once
-- finish the shop (*in progress*)
 
 **Medium priority:**
 - daily income
@@ -11,3 +10,7 @@ This page feature things on the priority list.
 
 **Low priority:**
 - inventory, not only immediate use
+
+## Done
+
+- finish the shop 
