@@ -1,6 +1,6 @@
 This page feature things on the priority list.
 
-# High priority:
+## High priority:
 - more funny texts in `work`, `slut`, `crime`
 - blackjack should not be as easy to win as it is now
 
