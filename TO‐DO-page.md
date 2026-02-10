@@ -1,6 +1,7 @@
 This page feature things on the priority list.
 
 ## High priority
+- lotto game
 - more funny texts in `work`, `slut`
 
 ## Medium priority
