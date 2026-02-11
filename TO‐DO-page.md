@@ -1,7 +1,6 @@
 This page feature things on the priority list.
 
 ## High priority
-- lotto game
 - more funny texts in `work`, `slut`
 
 ## Medium priority
@@ -19,3 +18,4 @@ This page feature things on the priority list.
 - multiple blackjack games should not be opened at once
 - more funny texts in `crime`
 - blackjack should not be as easy to win as it is now
+- lotto game
