@@ -3,6 +3,7 @@ This page feature things on the priority list.
 ## High priority
 - more funny texts in `work`, `slut`
 - fix `with`
+- the commands `slut` and `crime` add cash without removing them
 
 ## Medium priority
 - daily income
