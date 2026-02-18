@@ -4,6 +4,7 @@ This page feature things on the priority list.
 - more funny texts in `work`, `slut`
 - fix `with`
 - the commands `slut` and `crime` add cash without removing them
+- `crash` not always works
 
 ## Medium priority
 - daily income
