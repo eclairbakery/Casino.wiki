@@ -2,10 +2,12 @@ This page feature things on the priority list.
 
 ## High priority
 - more funny texts in `work`, `slut`
+- fix `with`
 
 ## Medium priority
 - daily income
 - `all` support everywhere
+- change colors to not always be green in some commands (like `rob`)
 
 ## Low priority
 - inventory, not only immediate use
